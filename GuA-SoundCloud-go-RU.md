@@ -3,11 +3,11 @@
 
 Добро пожаловать в официальную Wiki библиотеки **GuA SoundCloud SDK для Go**. Этот SDK предоставляет надежный и идиоматичный способ интеграции процесса авторизации SoundCloud OAuth 2.0 в ваши Go-приложения. На этой странице описаны следующие компоненты:
 
-* [GetAuthURL() (AuthSoundCloud)](https://www.google.com/search?q=%23getauthurl-authsoundcloud)
-* [ExchangeCodeForToken() (AuthSoundCloud)](https://www.google.com/search?q=%23exchangecodefortoken-authsoundcloud)
-* [TokenResponse (Struct)](https://www.google.com/search?q=%23tokenresponse-struct)
-* [RefreshToken() (AuthSoundCloud)](https://www.google.com/search?q=%23refreshtoken-authsoundcloud)
-* [SignOut() (AuthSoundCloud)](https://www.google.com/search?q=%23signout-authsoundcloud)
+* [GetAuthURL() (AuthSoundCloud)](https://github.com/ImperGram/GuA-SoundCloud-SDK-Go/wiki/GuA-SoundCloud-go-RU#getauthurl-authsoundcloud)
+* [ExchangeCodeForToken() (AuthSoundCloud)](https://github.com/ImperGram/GuA-SoundCloud-SDK-Go/wiki/GuA-SoundCloud-go-RU#exchangecodefortoken-authsoundcloud)
+* [TokenResponse (Struct)](https://github.com/ImperGram/GuA-SoundCloud-SDK-Go/wiki/GuA-SoundCloud-go-RU#tokenresponse-struct)
+* [RefreshToken() (AuthSoundCloud)](https://github.com/ImperGram/GuA-SoundCloud-SDK-Go/wiki/GuA-SoundCloud-go-RU#refreshtoken-authsoundcloud)
+* [SignOut() (AuthSoundCloud)](https://github.com/ImperGram/GuA-SoundCloud-SDK-Go/wiki/GuA-SoundCloud-go-RU#signout-authsoundcloud)
 
 ---
 
