@@ -2,11 +2,11 @@
 
 Welcome to the official wiki for the **GuA SoundCloud SDK for Go**. This library provides a robust, idiomatic way to integrate SoundCloud's OAuth 2.0 flow into your Go applications. This page describes the following components:
 
-* [GetAuthURL() (AuthSoundCloud)]()
-* [ExchangeCodeForToken() (AuthSoundCloud)]()
-* [TokenResponse (Struct)]()
-* [RefreshToken() (AuthSoundCloud)]()
-* [SignOut() (AuthSoundCloud)]()
+* [GetAuthURL() (AuthSoundCloud)](https://github.com/ImperGram/GuA-SoundCloud-SDK-Go/wiki/GuA-SoundCloud-go#getauthurl-authsoundcloud)
+* [ExchangeCodeForToken() (AuthSoundCloud)](https://github.com/ImperGram/GuA-SoundCloud-SDK-Go/wiki/GuA-SoundCloud-go#exchangecodefortoken-authsoundcloud)
+* [TokenResponse (Struct)](https://github.com/ImperGram/GuA-SoundCloud-SDK-Go/wiki/GuA-SoundCloud-go#tokenresponse-struct)
+* [RefreshToken() (AuthSoundCloud)](https://github.com/ImperGram/GuA-SoundCloud-SDK-Go/wiki/GuA-SoundCloud-go#refreshtoken-authsoundcloud)
+* [SignOut() (AuthSoundCloud)](https://github.com/ImperGram/GuA-SoundCloud-SDK-Go/wiki/GuA-SoundCloud-go#signout-authsoundcloud)
 
 ---
 
