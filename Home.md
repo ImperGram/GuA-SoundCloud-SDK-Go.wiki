@@ -1,5 +1,5 @@
 <details>
-<summary>release `v.0.0.1`</summary>
+<summary>release v.0.0.1</summary>
 
 
 ****All functions of the flow authentication API :****
